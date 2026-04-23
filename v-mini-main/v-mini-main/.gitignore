@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+client/.env
+server/.env
+server/uploads/*
+server/receipts/*
+!server/uploads/.gitkeep
+!server/receipts/.gitkeep
+npm-debug.log*
